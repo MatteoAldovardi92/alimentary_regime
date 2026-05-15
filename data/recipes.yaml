@@ -1,0 +1,134 @@
+on_days:
+  variation_1:
+    name: "The Quick Prep"
+    meals:
+      pre_workout:
+        - { item: "Loriana Piadina", amount: 1, unit: "piece" }
+        - { item: "Liquid egg whites", amount: 150, unit: "g" }
+        - { item: "Whole egg", amount: 1, unit: "piece" }
+        - { item: "Rice cakes", amount: 50, unit: "g" }
+        - { item: "Honey", amount: 30, unit: "g" }
+      post_workout:
+        - { item: "Tortelli alla zucca", amount: 250, unit: "g" }
+        - { item: "Chicken breast", amount: 120, unit: "g" }
+        - { item: "Spinach", amount: 150, unit: "g" }
+      meal_3:
+        - { item: "Bonduelle Pastallegre", amount: 1, unit: "portion" }
+        - { item: "Turkey breast", amount: 100, unit: "g" }
+        - { item: "Extra virgin olive oil", amount: 1, unit: "tablespoon" }
+      meal_4:
+        - { item: "Greek yogurt", amount: 170, unit: "g" }
+        - { item: "Oats", amount: 100, unit: "g" }
+        - { item: "Walnuts", amount: 30, unit: "g" }
+  variation_2:
+    name: "Classic Bodybuilding"
+    meals:
+      pre_workout:
+        - { item: "Cream of rice", amount: 120, unit: "g" }
+        - { item: "Whey protein", amount: 1, unit: "scoop" }
+        - { item: "Almond butter", amount: 20, unit: "g" }
+      post_workout:
+        - { item: "Jasmine rice", amount: 180, unit: "g" }
+        - { item: "White fish (cod)", amount: 130, unit: "g" }
+        - { item: "Zucchini", amount: 150, unit: "g" }
+        - { item: "Extra virgin olive oil", amount: 10, unit: "g" }
+      meal_3:
+        - { item: "Whole wheat pasta", amount: 100, unit: "g" }
+        - { item: "Lean ground chicken", amount: 100, unit: "g" }
+        - { item: "Crushed tomatoes", amount: 100, unit: "g" }
+      meal_4:
+        - { item: "Greek yogurt", amount: 170, unit: "g" }
+        - { item: "Granola", amount: 80, unit: "g" }
+        - { item: "Dark chocolate (85%)", amount: 30, unit: "g" }
+  variation_3:
+    name: "High Volume"
+    meals:
+      pre_workout:
+        - { item: "Sourdough bread", amount: 4, unit: "slices" }
+        - { item: "Turkey breast", amount: 100, unit: "g" }
+        - { item: "Avocado", amount: 40, unit: "g" }
+        - { item: "Apple", amount: 1, unit: "piece" }
+      post_workout:
+        - { item: "Sweet potato", amount: 600, unit: "g" }
+        - { item: "Chicken breast", amount: 120, unit: "g" }
+        - { item: "Green beans", amount: 150, unit: "g" }
+      meal_3:
+        - { item: "Basmati rice", amount: 100, unit: "g" }
+        - { item: "Shrimp", amount: 120, unit: "g" }
+        - { item: "Bell peppers", amount: 150, unit: "g" }
+      meal_4:
+        - { item: "Banana", amount: 1, unit: "piece" }
+        - { item: "Oats", amount: 60, unit: "g" }
+        - { item: "Casein protein", amount: 1, unit: "scoop" }
+        - { item: "Peanut butter", amount: 20, unit: "g" }
+        - { item: "Almond milk", amount: 200, unit: "ml" } # Estimated amount for smoothie
+
+off_days:
+  variation_1:
+    name: "Traditional Slow Cooking"
+    meals:
+      pasto_1:
+        - { item: "Oats", amount: 90, unit: "g" }
+        - { item: "Whey protein", amount: 1, unit: "scoop" }
+        - { item: "Peanut butter", amount: 20, unit: "g" }
+        - { item: "Blueberries", amount: 1, unit: "handful" }
+      pasto_2:
+        - { item: "Lean beef", amount: 150, unit: "g" }
+        - { item: "Potatoes", amount: 300, unit: "g" }
+        - { item: "Carrots", amount: 100, unit: "g" }
+      pasto_3:
+        - { item: "Basmati rice", amount: 90, unit: "g" }
+        - { item: "Salmon", amount: 120, unit: "g" }
+        - { item: "Swiss chard", amount: 150, unit: "g" }
+        - { item: "Leeks", amount: 50, unit: "g" }
+      pasto_4:
+        - { item: "Cottage cheese", amount: 200, unit: "g" }
+        - { item: "Rice cakes", amount: 3, unit: "piece" }
+        - { item: "Almonds", amount: 20, unit: "g" }
+        - { item: "Honey", amount: 1, unit: "drizzle" }
+  variation_2:
+    name: "Fresh & Crisp"
+    meals:
+      pasto_1:
+        - { item: "Whole egg", amount: 2, unit: "piece" }
+        - { item: "Liquid egg whites", amount: 1, unit: "piece" } # Using "piece" for consistency with text, but maybe should be g?
+        - { item: "Whole grain toast", amount: 3, unit: "slices" }
+        - { item: "Melon", amount: 1, unit: "slice" }
+      pasto_2:
+        - { item: "Quinoa", amount: 90, unit: "g" }
+        - { item: "Chicken breast", amount: 130, unit: "g" }
+        - { item: "Cherry tomatoes", amount: 100, unit: "g" }
+        - { item: "Extra virgin olive oil", amount: 15, unit: "g" }
+      pasto_3:
+        - { item: "White fish", amount: 150, unit: "g" }
+        - { item: "Potatoes", amount: 300, unit: "g" }
+        - { item: "Radishes", amount: 100, unit: "g" }
+        - { item: "Cucumber", amount: 100, unit: "g" }
+        - { item: "Extra virgin olive oil", amount: 15, unit: "g" }
+      pasto_4:
+        - { item: "Greek yogurt", amount: 200, unit: "g" }
+        - { item: "Casein protein", amount: 1, unit: "scoop" }
+        - { item: "Oats", amount: 40, unit: "g" }
+        - { item: "Walnuts", amount: 15, unit: "g" }
+  variation_3:
+    name: "Comfort Bowls"
+    meals:
+      pasto_1:
+        - { item: "Oats", amount: 60, unit: "g" }
+        - { item: "Liquid egg whites", amount: 100, unit: "g" }
+        - { item: "Whey protein", amount: 0.5, unit: "scoop" }
+        - { item: "Almond butter", amount: 15, unit: "g" }
+        - { item: "Maple syrup", amount: 1, unit: "tablespoon" }
+      pasto_2:
+        - { item: "Turkey breast", amount: 150, unit: "g" }
+        - { item: "Potatoes", amount: 300, unit: "g" }
+        - { item: "Celery", amount: 50, unit: "g" }
+      pasto_3:
+        - { item: "Rice noodles", amount: 90, unit: "g" }
+        - { item: "Chicken breast", amount: 120, unit: "g" }
+        - { item: "Bok choy", amount: 100, unit: "g" }
+      pasto_4:
+        - { item: "Greek yogurt", amount: 170, unit: "g" }
+        - { item: "Apple", amount: 1, unit: "piece" }
+        - { item: "Dark chocolate", amount: 20, unit: "g" }
+        - { item: "Almonds", amount: 10, unit: "g" }

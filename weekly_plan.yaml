@@ -1,0 +1,21 @@
+monday:
+  day_type: "ON"
+  variation: 1
+tuesday:
+  day_type: "OFF"
+  variation: 1
+wednesday:
+  day_type: "ON"
+  variation: 2
+thursday:
+  day_type: "OFF"
+  variation: 2
+friday:
+  day_type: "ON"
+  variation: 3
+saturday:
+  day_type: "OFF"
+  variation: 3
+sunday:
+  day_type: "OFF"
+  variation: 1
